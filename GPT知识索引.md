@@ -1,5 +1,5 @@
 # 1 基础篇
-
+1. `视频` [中文互联网ChatGPT最全插件功能演示](https://www.bilibili.com/video/BV1hz4y1h7YN/?buvid=ad4898b17bf8b490c320d45bec68118c&is_story_h5=false&mid=9%2F6Gg%2Fhr6u5NGuQO8DKEFQ%3D%3D&p=1&plat_id=116&share_from=ugc&share_medium=iphone&share_plat=ios&share_session_id=8D8D4853-716B-4D0D-B65A-07D0673216D3&share_source=COPY&share_tag=s_i&timestamp=1683002712&unique_k=HtsDiB3&up_id=14097567&vd_source=2f37299b84cf374e478a6f5b7e261b61)
 
 
 # 2 中级篇
