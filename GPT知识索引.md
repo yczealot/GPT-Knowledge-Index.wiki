@@ -17,3 +17,4 @@
 
 2. [【精校版】Andrej Karpathy微软Build大会精彩演讲： GPT状态和原理 - 解密OpenAI模型训练](https://www.bilibili.com/video/BV1ts4y1T7UH/?spm_id_from=333.880.my_history.page.click&vd_source=a973ecde3b8b546e5cb1847d21e37b3b)
 
+
