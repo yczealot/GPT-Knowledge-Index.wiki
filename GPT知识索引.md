@@ -15,15 +15,21 @@ Alchian花生：[中文互联网ChatGPT最全插件功能演示](https://www.bil
 
 7. `文字` 王建硕、Sarah：[大白话聊 ChatGPT](https://d58hixvcd6.feishu.cn/docx/HfMEds7Z1ov37wxqM19czTBinWg)
 
+8. `文字` YJango：[万字科普GPT4为何会颠覆现有工作流](https://www.bilibili.com/video/BV1MY4y1R7EN/?vd_source=2f37299b84cf374e478a6f5b7e261b61)
+
 
 # 2 中级篇
 1. `视频`Andrej Karpathy：[【精校版】微软Build大会精彩演讲： GPT状态和原理 - 解密OpenAI模型训练](https://www.bilibili.com/video/BV1ts4y1T7UH/?spm_id_from=333.880.my_history.page.click&vd_source=a973ecde3b8b546e5cb1847d21e37b3b)
 
    `文字`[【精华版】](https://github.com/yczealot/GPT-Knowledge-Index/wiki/Andrej-Karpathy%E5%BE%AE%E8%BD%AFBuild%E5%A4%A7%E4%BC%9A%E7%B2%BE%E5%BD%A9%E6%BC%94%E8%AE%B2%EF%BC%9A-GPT%E7%8A%B6%E6%80%81%E5%92%8C%E5%8E%9F%E7%90%86)
 
+2. `视频` 微软：[使用 GitHub Copilot 学习 AI](https://www.youtube.com/watch?v=KDUlSTrl_yc&list=PLlrxD0HtieHiATMDpZkxxQL0YTTiMbcR9&index=1)
+
 
 # 3 高级篇
 1. `视频` 吴恩达、OpenAI：[【双语字幕版】使用ChatGPT API构建系统课程](https://pan.baidu.com/s/1BgUKWwh5YSby3IVkGvLi_w?pwd=22b7) 提取码: 22b7
+
+2. `视频` 李沐：[Transformer论文逐段精读](https://www.bilibili.com/video/BV1pu411o7BE/?spm_id_from=333.999.0.0&vd_source=2f37299b84cf374e478a6f5b7e261b61)
 
 # 4 其它
 1. 遥行Gofurther
