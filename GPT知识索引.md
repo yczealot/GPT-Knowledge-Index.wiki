@@ -11,6 +11,8 @@
 5. `视频` 
 Alchian花生：[中文互联网ChatGPT最全插件功能演示](https://www.bilibili.com/video/BV1hz4y1h7YN/?buvid=ad4898b17bf8b490c320d45bec68118c&is_story_h5=false&mid=9%2F6Gg%2Fhr6u5NGuQO8DKEFQ%3D%3D&p=1&plat_id=116&share_from=ugc&share_medium=iphone&share_plat=ios&share_session_id=8D8D4853-716B-4D0D-B65A-07D0673216D3&share_source=COPY&share_tag=s_i&timestamp=1683002712&unique_k=HtsDiB3&up_id=14097567&vd_source=2f37299b84cf374e478a6f5b7e261b61)
 
+6. `文字` OpenAI：[【英文版，可用google翻译】GPT 最佳实践](https://platform.openai.com/docs/guides/gpt-best-practices/gpt-best-practices)
+
 
 # 2 中级篇
 1. `视频`Andrej Karpathy：[【精校版】微软Build大会精彩演讲： GPT状态和原理 - 解密OpenAI模型训练](https://www.bilibili.com/video/BV1ts4y1T7UH/?spm_id_from=333.880.my_history.page.click&vd_source=a973ecde3b8b546e5cb1847d21e37b3b)
