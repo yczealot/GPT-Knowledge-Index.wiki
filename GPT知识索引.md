@@ -13,6 +13,8 @@ Alchian花生：[中文互联网ChatGPT最全插件功能演示](https://www.bil
 
 6. `文字` OpenAI：[【英文版，可用google翻译】GPT 最佳实践](https://platform.openai.com/docs/guides/gpt-best-practices/gpt-best-practices)
 
+7. `文字` 王建硕、Sarah：[大白话聊 ChatGPT](https://d58hixvcd6.feishu.cn/docx/HfMEds7Z1ov37wxqM19czTBinWg)
+
 
 # 2 中级篇
 1. `视频`Andrej Karpathy：[【精校版】微软Build大会精彩演讲： GPT状态和原理 - 解密OpenAI模型训练](https://www.bilibili.com/video/BV1ts4y1T7UH/?spm_id_from=333.880.my_history.page.click&vd_source=a973ecde3b8b546e5cb1847d21e37b3b)
