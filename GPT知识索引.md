@@ -17,6 +17,8 @@ Alchian花生：[中文互联网ChatGPT最全插件功能演示](https://www.bil
 
 8. `文字` YJango：[万字科普GPT4为何会颠覆现有工作流](https://www.bilibili.com/video/BV1MY4y1R7EN/?vd_source=2f37299b84cf374e478a6f5b7e261b61)
 
+9. `文字` Google：[生成式 AI 学习路径](https://www.cloudskillsboost.google/journeys/118)
+
 
 # 2 中级篇
 1. `视频`Andrej Karpathy：[【精校版】微软Build大会精彩演讲： GPT状态和原理 - 解密OpenAI模型训练](https://www.bilibili.com/video/BV1ts4y1T7UH/?spm_id_from=333.880.my_history.page.click&vd_source=a973ecde3b8b546e5cb1847d21e37b3b)
