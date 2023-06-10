@@ -1,1 +1,13 @@
-Welcome to the GPT-Knowledge-Index wiki!
+# 1 基础篇
+## 1.1 视频
+
+
+## 1.2 文字
+
+
+# 2 中级篇
+## 1.1 视频
+
+1. 
+
+# 3 高级篇
