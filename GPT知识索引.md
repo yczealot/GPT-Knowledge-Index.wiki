@@ -33,6 +33,8 @@ Alchian花生：[中文互联网ChatGPT最全插件功能演示](https://www.bil
 
 2. `视频` 李沐：[Transformer论文逐段精读](https://www.bilibili.com/video/BV1pu411o7BE/?spm_id_from=333.999.0.0&vd_source=2f37299b84cf374e478a6f5b7e261b61)
 
+3. `视频` Andrej：[神经网络：从零开始](https://karpathy.ai/zero-to-hero.html)
+
 # 4 资源网站
 1. 遥行Gofurther
 ：[GPT/AIGC/LLM/NLP/ChatGPT 学习资料](https://gofurther.feishu.cn/docx/Enofdl25BotoVrxth8ec4rNBn5c)
