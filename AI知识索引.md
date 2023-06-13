@@ -15,7 +15,7 @@ Alchian花生：[中文互联网ChatGPT最全插件功能演示](https://www.bil
 
 7. `文字` 王建硕、Sarah：[大白话聊 ChatGPT](https://d58hixvcd6.feishu.cn/docx/HfMEds7Z1ov37wxqM19czTBinWg)
 
-8. `文字` YJango：[万字科普GPT4为何会颠覆现有工作流](https://www.bilibili.com/video/BV1MY4y1R7EN/?vd_source=2f37299b84cf374e478a6f5b7e261b61)
+8. `视频` YJango：[万字科普GPT4为何会颠覆现有工作流](https://www.bilibili.com/video/BV1MY4y1R7EN/?vd_source=2f37299b84cf374e478a6f5b7e261b61)
 
 9. `文字` Google：[生成式 AI 学习路径](https://www.cloudskillsboost.google/journeys/118)
 
