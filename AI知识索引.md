@@ -5,7 +5,7 @@
 
     `文字`[【完整版】](https://islinxu.github.io/prompt-engineering-note/Introduction/index.html)
 4. `视频` [B站第一套系统的AI绘画课！零基础学会Stable Diffusion](https://www.bilibili.com/video/BV1As4y127HW/?buvid=ad4898b17bf8b490c320d45bec68118c&is_story_h5=false&mid=9%2F6Gg%2Fhr6u5NGuQO8DKEFQ%3D%3D&p=1&plat_id=114&share_from=ugc&share_medium=iphone&share_plat=ios&share_session_id=370B3E16-866D-4AA2-B4AF-1D8F90C2B2CC&share_source=COPY&share_tag=s_i&timestamp=1682390994&unique_k=Z45t1Tt&up_id=1814756990&vd_source=2f37299b84cf374e478a6f5b7e261b61—)
-5. `文字` WolframAlpha之父：[ChatGPT为啥这么强：万字长文详解](https://zhuanlan.zhihu.com/p/606817644)
+5. `文字` WolframAlpha之父：[ChatGPT为啥这么强：万字长文详解](https://hub.baai.ac.cn/view/24216)
 6. `视频` 
 Alchian花生：[中文互联网ChatGPT最全插件功能演示](https://www.bilibili.com/video/BV1hz4y1h7YN/?buvid=ad4898b17bf8b490c320d45bec68118c&is_story_h5=false&mid=9%2F6Gg%2Fhr6u5NGuQO8DKEFQ%3D%3D&p=1&plat_id=116&share_from=ugc&share_medium=iphone&share_plat=ios&share_session_id=8D8D4853-716B-4D0D-B65A-07D0673216D3&share_source=COPY&share_tag=s_i&timestamp=1683002712&unique_k=HtsDiB3&up_id=14097567&vd_source=2f37299b84cf374e478a6f5b7e261b61)
 7. `文字` OpenAI：[【英文版，可用google翻译】GPT 最佳实践](https://platform.openai.com/docs/guides/gpt-best-practices/gpt-best-practices)
