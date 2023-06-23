@@ -35,6 +35,9 @@ Alchian花生：[中文互联网ChatGPT最全插件功能演示](https://www.bil
 
 2. WayToAGI：[通往AGI之路](https://ywh1bkansf.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8ehttps://ywh1bkansf.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e)
 
+3. Hasan Toor：[GPT高级课程](https://doc.clickup.com/37456139/p/h/13q28b-4264/51d8948d0ea8802)
+
+
 # 5 国产大模型
 1. [百度文心一言](https://chat.baidu.com/)
 2. [讯飞星火认识大模型](https://xinghuo.xfyun.cn/)
